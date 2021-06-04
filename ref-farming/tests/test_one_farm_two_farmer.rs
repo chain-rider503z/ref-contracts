@@ -119,7 +119,7 @@ fn test_one_farm_two_farmers() {
     let out_come = call!(
         farmer1,
         farming.claim_reward_by_farm(farm_id.clone()),
-        deposit = 1
+        deposit = 0
     );
     out_come.assert_success();
     let farm_info = show_farminfo(&farming, farm_id.clone());
